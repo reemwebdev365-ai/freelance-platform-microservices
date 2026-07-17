@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\main",
+    "\\src\\main\\java",
+    "\\src\\main\\java\\com",
+    "\\src\\main\\java\\com\\freelance",
+    "\\src\\main\\java\\com\\freelance\\eureka_server",
+    "\\src\\main\\resources"
+  ],
+  "SelectedNode": "\\src\\main\\java\\com\\freelance\\eureka_server\\EurekaServerApplication.java",
+  "PreviewInSolutionExplorer": false
+}
